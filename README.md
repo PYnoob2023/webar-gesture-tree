@@ -1,6 +1,10 @@
-# 星光圣诞树
+# 星光圣诞树 · WebAR Gesture Tree
+
+**在线体验 / Live Demo:** https://pynoob2023.github.io/webar-gesture-tree/
 
 一个使用 Canvas 和 MediaPipe Hands 的轻量网页互动：食指带起火花，V 手势点亮霓虹，张手变成星球，握拳聚回圣诞树。保留原来的 1500 颗粒子与四种交互，没有引入前端框架。
+
+A lightweight zero-framework web interactive particle scene powered by HTML5 Canvas and MediaPipe Hands (all camera processing runs locally in the browser): trace sparks with your index finger, trigger neon glow with a peace sign, expand into a planet with an open palm, and gather back into a Christmas tree with a fist.
 
 ## 使用
 
